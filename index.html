@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>胡贞虎 - 数据开发工程师</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">胡贞虎<span class="logo-dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#experience">经历</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主页头部 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">胡贞虎</h1>
+                <h2 class="hero-subtitle">数据开发工程师 · 应届生</h2>
+                <p class="hero-description">专注于数据库架构、SQL优化与数据处理平台搭建，致力于通过数据技术驱动业务价值。</p>
+                <div class="hero-info">
+                    <div class="info-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>辽宁工业大学 · 数据科学与大数据技术</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>辽宁锦州 · 籍贯贵州</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>预计 2026年7月毕业</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">联系我</a>
+                    <a href="#projects" class="btn btn-secondary">查看项目</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="code-snippet">
+                    <div class="code-header">
+                        <span class="code-dot red"></span>
+                        <span class="code-dot yellow"></span>
+                        <span class="code-dot green"></span>
+                        <span class="code-title">data_developer.py</span>
+                    </div>
+                    <pre><code># 数据开发工程师
+class DataDeveloper:
+    def __init__(self):
+        self.name = "胡贞虎"
+        self.skills = ["MySQL", "Java", "Python", "Hadoop", "Spark"]
+        self.focus = "数据开发"
+
+    def analyze(self, problem):
+        return self.solve_with_data(problem)
+
+    def build(self, system):
+        return self.optimize_performance(system)</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>辽宁工业大学数据科学与大数据技术专业2022级本科生，主攻<strong>数据开发方向</strong>。通过核心课程学习与完整项目实战，系统掌握了从业务梳理、数据模型设计到SQL优化、平台搭建的全流程能力。</p>
+                    <p>性格沉稳严谨，逻辑思维清晰，具备较强的项目推进、团队协作与标准化流程梳理经验。对<strong>大数据与AI应用融合</strong>有浓厚兴趣，期待在数据开发岗位上为企业数据平台建设与数据融合业务贡献价值。</p>
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <i class="fas fa-database"></i>
+                            <h3>数据库专家</h3>
+                            <p>精通MySQL设计与优化</p>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-code"></i>
+                            <h3>全栈思维</h3>
+                            <p>具备前后端开发基础</p>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>数据驱动</h3>
+                            <p>以数据支撑业务决策</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <h3><i class="fas fa-info-circle"></i> 基本信息</h3>
+                    <div class="card-content">
+                        <div class="info-row">
+                            <span class="label">姓名</span>
+                            <span class="value">胡贞虎</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">出生</span>
+                            <span class="value">2001年7月</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">籍贯</span>
+                            <span class="value">贵州</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">现居</span>
+                            <span class="value">辽宁锦州</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">院校</span>
+                            <span class="value">辽宁工业大学</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">专业</span>
+                            <span class="value">数据科学与大数据技术</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">毕业</span>
+                            <span class="value">2026年7月</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">求职意向</span>
+                            <span class="value highlight-text">数据开发工程师</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 校园经历 -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title">校园经历</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2024.09 - 2025.06</div>
+                    <div class="timeline-content">
+                        <h3>辽宁工业大学网络信息中心 · 网络运维部副部长</h3>
+                        <ul>
+                            <li>协同5人团队完成校园网络设备升级与网段规划，推动项目按期落地，设备故障发生率显著降低</li>
+                            <li>主导梳理运维流程，形成标准化操作手册，提升团队协作与问题处理效率</li>
+                            <li>累计处理师生网络故障及技术咨询超50次，解决率95%以上</li>
+                            <li>按月开展设备巡检并完成数据统计，为校园网络持续优化提供有效数据支撑</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">项目管理</span>
+                            <span class="tag">团队协作</span>
+                            <span class="tag">流程优化</span>
+                            <span class="tag">数据统计</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-note">
+                    <i class="fas fa-lightbulb"></i>
+                    <p>这段经历不仅锻炼了技术排查能力，更培养了我以<strong>数据驱动决策</strong>、通过<strong>流程优化</strong>提升效率的工程思维。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目实战 -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">项目实战</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>校园点餐系统</h3>
+                    <div class="project-subtitle">类美团外卖 · 数据库开发负责人</div>
+                    <ul class="project-details">
+                        <li><strong>核心职责</strong>：设计8张核心业务数据表，搭建完整的MySQL数据库架构</li>
+                        <li><strong>性能优化</strong>：优化SQL语句与索引，核心查询响应速度提升<strong>60%</strong></li>
+                        <li><strong>成果价值</strong>：系统稳定支撑日常超200笔订单的并发处理</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">数据库设计</span>
+                        <span class="tech-tag">SQL优化</span>
+                        <span class="tech-tag">高并发</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>药品库存管理系统</h3>
+                    <div class="project-subtitle">数据库开发负责人</div>
+                    <ul class="project-details">
+                        <li><strong>业务梳理</strong>：分析出入库、效期预警等业务流程，借助AI完成数据库全流程搭建</li>
+                        <li><strong>架构实现</strong>：配置表结构、索引及关联关系，搭建效期预警数据逻辑</li>
+                        <li><strong>项目价值</strong>：实现药品过期风险自动提醒，降低药品过期损耗风险</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">业务建模</span>
+                        <span class="tech-tag">AI辅助开发</span>
+                        <span class="tech-tag">预警系统</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-note">
+                <i class="fas fa-code"></i>
+                <p>两项实战均独立担任<strong>数据库开发负责人</strong>，从零完成业务建模、表结构设计、索引优化到性能调优的全流程，积累了扎实的MySQL实战经验与业务数据化能力。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能特长 -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">技能特长</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-database"></i>
+                        <h3>数据库能力</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li><strong>MySQL精通</strong>：数据表结构设计、索引优化、SQL编写与调试</li>
+                        <li><strong>实战经验</strong>：可独立完成业务数据库搭建、核心数据模型设计及运维优化</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>开发与工具</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li><strong>编程语言</strong>：Java、Python基础语法，能借助AI完成数据清洗、处理脚本开发</li>
+                        <li><strong>工具熟练</strong>：Excel、Visio制作数据报表、绘制ER图与业务流程图</li>
+                        <li><strong>前端经验</strong>：具备cursor前端开发经验，了解数据可视化基础</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-server"></i>
+                        <h3>大数据技术</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li><strong>生态基础</strong>：熟悉Hadoop、Spark、HBase、HDFS等大数据生态基础技术</li>
+                        <li><strong>平台搭建</strong>：掌握Linux，可搭建轻量级数据处理平台，完成数据清洗、去重、融合</li>
+                        <li><strong>数据治理</strong>：了解数据仓库搭建与大数据治理基本理念</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="skills-table">
+                <h3><i class="fas fa-table"></i> 技术栈概览</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>领域</th>
+                            <th>核心技能</th>
+                            <th>掌握程度</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>数据库</strong></td>
+                            <td>MySQL</td>
+                            <td><span class="level expert">精通</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>开发语言</strong></td>
+                            <td>Java, Python</td>
+                            <td><span class="level intermediate">熟练</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>大数据生态</strong></td>
+                            <td>Hadoop, Spark, HBase, HDFS</td>
+                            <td><span class="level intermediate">熟悉</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>开发工具</strong></td>
+                            <td>Excel, Visio, Git, Linux</td>
+                            <td><span class="level intermediate">熟练</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我 -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3><i class="fas fa-bullseye"></i> 职业定位</h3>
+                        <p>寻求<strong>数据开发</strong>相关岗位，期待能助力企业数据平台建设、数据治理与数据融合等核心业务落地，在实战中成长为一名优秀的数据工程师。</p>
+                        <div class="personal-traits">
+                            <h4>个人特质：</h4>
+                            <ul>
+                                <li>性格沉稳严谨，逻辑思维清晰</li>
+                                <li>拥有项目推进、团队协作及标准化流程梳理经验</li>
+                                <li>学习能力强，能快速适配职场节奏，稳定性高</li>
+                                <li>对大数据与AI应用融合有浓厚兴趣</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="contact-methods">
+                        <h3><i class="fas fa-envelope"></i> 联系方式</h3>
+                        <div class="method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>电话</strong>
+                                <p>15641698810</p>
+                            </div>
+                        </div>
+                        <div class="method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>邮箱</strong>
+                                <p>15641698810@163.com</p>
+                            </div>
+                        </div>
+                        <div class="method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>地址</strong>
+                                <p>辽宁锦州 · 籍贯贵州</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-action">
+                    <h3>期待与您携手，用数据创造价值。</h3>
+                    <p>如果您对我的背景和能力感兴趣，欢迎通过以下方式联系我：</p>
+                    <div class="action-buttons">
+                        <a href="tel:15641698810" class="btn btn-primary">
+                            <i class="fas fa-phone"></i> 拨打电话
+                        </a>
+                        <a href="mailto:15641698810@163.com" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i> 发送邮件
+                        </a>
+                    </div>
+                    <div class="update-info">
+                        <i class="fas fa-info-circle"></i>
+                        <p>最后更新：2026年3月 | 本页面将持续维护更新</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 胡贞虎 - 数据开发工程师个人主页</p>
+            <p>本网站为纯静态页面，基于HTML5、CSS3和原生JavaScript构建。</p>
+            <div class="footer-links">
+                <a href="#home">返回顶部</a>
+                <span>·</span>
+                <a href="javascript:window.print()">打印简历</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
